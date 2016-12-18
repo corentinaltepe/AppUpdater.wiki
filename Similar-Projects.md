@@ -10,6 +10,4 @@ https://wyday.com/wyupdate/
 https://github.com/wyattoday/wyupdate
 
 User interface look very friendly and advanced. 
-wyBuild enables integrating the updater easily to app. It is not free nor open-source
-
-.
+wyBuild enables integrating the updater easily to app. It is not free nor open-source.
